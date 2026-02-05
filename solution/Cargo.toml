@@ -1,0 +1,13 @@
+[package]
+name = "solution"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+clap = { version = "4.5", features = ["derive"] }
+rusqlite = { version = "0.31.0", features = ["bundled"] }
+byteorder = "1.5"
+
+[[bin]]
+name = "solution"
+path = "main.rs"
